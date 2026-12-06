@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffdfb">
+<meta name="description" content="A little birthday corner made with love for Sachu.">
+<title>For Sachu ♡ — A little piece of our story</title>
+<style>
+:root{--ink:#34302f;--muted:#827976;--paper:#fffdfb;--cream:#f8f3ee;--rose:#c78e8b;--rose2:#f2dfdc;--gold:#b99b69;--line:#eadfd8;--white:#fff;--shadow:0 18px 55px rgba(74,51,45,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.sans,.eyebrow,.nav,.btn,.small,.reason-no{font-family:Arial,Helvetica,sans-serif} .eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+/* opening */
+#opening{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;background:radial-gradient(circle at 50% 35%,#fff 0,#fffaf7 48%,#f7eeea 100%);position:relative;overflow:hidden}
+#opening:before,#opening:after{content:'✿';position:absolute;color:#d9b9b0;font-size:clamp(5rem,17vw,12rem);opacity:.18;top:8%;left:6%;transform:rotate(-18deg)}#opening:after{content:'❀';left:auto;right:7%;top:auto;bottom:8%;transform:rotate(18deg)}
+.open-card{max-width:650px;position:relative;z-index:1}.tiny-line{width:55px;height:1px;background:var(--gold);margin:22px auto}.open-card h1{font-size:clamp(3rem,10vw,6.4rem);font-weight:400;line-height:1.02;margin:12px 0;color:#51413e}.open-card h1 span{color:var(--rose);font-style:italic}.open-card p{color:var(--muted);font-size:1.08rem;max-width:470px;margin:0 auto 26px}.cake{font-size:4rem;display:inline-block;filter:drop-shadow(0 8px 12px #cba9a455);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}
+.btn{border:0;border-radius:99px;background:var(--rose);color:#fff;padding:13px 24px;letter-spacing:.05em;font-size:.78rem;box-shadow:0 8px 22px #c78e8b44;transition:.2s}.btn:hover{transform:translateY(-2px);background:#b77e7b}.btn.secondary{background:#fff;color:#8d6863;border:1px solid var(--line);box-shadow:none}
+#site{display:none}.nav{position:sticky;top:0;z-index:20;background:#fffdfbf0;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;gap:20px;align-items:center;justify-content:center;padding:13px 12px;overflow-x:auto;white-space:nowrap}.nav a{font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:#746b68}.nav a:hover{color:var(--rose)}
+main{overflow:hidden}.hero{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 22px 70px;background:linear-gradient(180deg,#fffdfb,#fbf4f0)}.hero-inner{max-width:780px}.hero h2{font-size:clamp(3rem,9vw,6.6rem);font-weight:400;line-height:1.03;margin:15px 0}.hero h2 em{color:var(--rose);font-weight:400}.hero p{max-width:560px;margin:0 auto;color:var(--muted);font-size:1.08rem}.scroll-note{margin-top:35px;color:var(--gold);font: .68rem Arial;letter-spacing:.2em;text-transform:uppercase}
+.section{padding:82px 20px;max-width:1050px;margin:auto}.section-head{text-align:center;margin-bottom:36px}.section-head h2{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:400;line-height:1.1;margin:8px 0 10px}.section-head p{color:var(--muted);margin:0}.letter-card{max-width:800px;margin:auto;background:#fff;padding:clamp(25px,6vw,58px);border:1px solid var(--line);box-shadow:var(--shadow);position:relative}.letter-card:before{content:'♡';position:absolute;top:12px;right:20px;color:#d6aaa5;font-size:2rem}.letter-card p{font-size:1.05rem;margin:0 0 18px}.sign{color:var(--rose);font-style:italic;font-size:1.2rem;margin-top:28px!important}
+.timeline{max-width:760px;margin:auto;display:grid;gap:12px}.chapter{border:1px solid var(--line);background:#fff;border-radius:14px;overflow:hidden}.chapter summary{list-style:none;display:grid;grid-template-columns:42px 1fr 24px;gap:12px;align-items:center;padding:17px 19px;cursor:pointer}.chapter summary::-webkit-details-marker{display:none}.chapter summary .num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--gold);font: .75rem Arial}.chapter summary strong{display:block;font-size:1.12rem;font-weight:400}.chapter summary small{font: .7rem Arial;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.chapter summary b{color:var(--rose);font:1.3rem Arial}.chapter[open] summary b{transform:rotate(45deg)}.chapter-body{padding:0 22px 20px 73px;color:#6f6561}
+.reasons-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.reason{min-height:145px;text-align:left;border:1px solid var(--line);border-radius:13px;padding:18px;background:#fff;transition:.2s;color:var(--ink)}.reason:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d8b5af}.reason-no{font-size:.68rem;color:var(--gold);letter-spacing:.15em}.reason strong{display:block;font-size:1.08rem;font-weight:400;margin:9px 0}.reason .reveal{display:none;color:var(--muted);font-size:.92rem}.reason.open{background:#fff9f7}.reason.open .reveal{display:block}.reason.open strong{color:#a66f6a}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.photo{border:0;padding:0;background:#eee;overflow:hidden;border-radius:5px;aspect-ratio:4/5;box-shadow:0 5px 18px #47312b12}.photo:nth-child(5n+1){aspect-ratio:3/4}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s}.photo:hover img{transform:scale(1.045)}.video-box{max-width:760px;margin:auto;background:#fff;padding:12px;border:1px solid var(--line);box-shadow:var(--shadow)}video{width:100%;display:block;max-height:520px;background:#211d1b}.video-caption{text-align:center;padding:12px 8px 5px;color:var(--muted);font-style:italic}
+.final-card{max-width:780px;margin:auto;text-align:center;padding:clamp(28px,7vw,65px);background:linear-gradient(145deg,#fff,#fbf1ed);border:1px solid var(--line);border-radius:18px}.final-card h2{font-size:clamp(2.5rem,7vw,4.4rem);font-weight:400;line-height:1.05;margin:8px 0 20px}.final-card p{color:#6f6561}.signature{font-style:italic;color:var(--rose);font-size:1.35rem;margin-top:24px}.footer{text-align:center;padding:28px;color:#a49a95;font: .68rem Arial;letter-spacing:.13em}
+/* modal + confetti */
+#lightbox{position:fixed;inset:0;background:#171312ed;z-index:50;display:none;place-items:center;padding:20px}#lightbox.show{display:grid}#lightbox img{max-width:min(94vw,1000px);max-height:86svh;object-fit:contain}#lightbox button{position:absolute;top:18px;right:18px;border:1px solid #ffffff55;background:#ffffff18;color:white;border-radius:50%;width:42px;height:42px;font-size:1.3rem}#confetti{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}.piece{position:absolute;top:-20px;width:8px;height:13px;animation:fall 3.6s linear forwards;opacity:.9}@keyframes fall{to{transform:translateY(110svh) rotate(760deg);opacity:.2}}
+@media(max-width:700px){.nav{justify-content:flex-start;padding-left:16px}.section{padding:65px 16px}.reasons-grid{grid-template-columns:repeat(2,1fr);gap:9px}.reason{min-height:130px;padding:14px}.gallery{grid-template-columns:repeat(2,1fr);gap:8px}.gallery .photo:last-child:nth-child(odd){grid-column:span 2;aspect-ratio:16/9}.hero{min-height:62vh}.chapter summary{padding:14px}.chapter-body{padding-left:68px}}
+@media(max-width:380px){.reasons-grid{grid-template-columns:1fr}.reason{min-height:0}}
+</style>
+</head>
+<body>
+<div id="opening">
+ <div class="open-card">
+  <div class="eyebrow">a little corner of the internet · just for you</div>
+  <div class="tiny-line"></div>
+  <div class="cake" aria-hidden="true">🎂</div>
+  <h1>Happy Birthday,<br><span>Sachu.</span></h1>
+  <p>I made you a little something. No rush — open it when you have a quiet moment.</p>
+  <button class="btn" id="enter">Open your little surprise ♡</button>
+  <div class="tiny-line"></div>
+  <div class="eyebrow">made with love · from chunnu</div>
+ </div>
+</div>
+<div id="site">
+ <nav class="nav" aria-label="Main navigation">
+  <a href="#letter">A note</a><a href="#story">Our story</a><a href="#reasons">23 reasons</a><a href="#photos">The photographs</a><a href="#video">A little video</a><a href="#last">One last thing</a>
+ </nav>
+ <main>
+  <header class="hero" id="home"><div class="hero-inner"><div class="eyebrow">a little something dedicated for you</div><h2>For <em>Sachu.</em></h2><p>Some people become part of your story so quietly that you only realise later how much of the story has started to revolve around them. This little corner is for you.</p><div class="scroll-note">best opened slowly · preferably with a smile ↓</div></div></header>
+  <section class="section" id="letter"><div class="section-head"><div class="eyebrow">before anything else</div><h2>Where do I even begin?</h2><p>A note I wanted you to have.</p></div>
+   <article class="letter-card">
+    <p>Well, I suppose I should start at the beginning. The actual beginning.</p>
+    <p>I still remember the first day I met you. It was during an activity, and I had absolutely no idea you were a Malayali until you started speaking Malayalam with Ammu and Kari. And then you were introduced to us. Funny, isn't it? At that exact moment, I had no clue that Sachu V. Joseph would eventually become one of the most important people in my life — someone I would come to love and cherish more than I could have ever imagined.</p>
+    <p>I don't think you understand what your smile does to me. It is genuinely one of my favourite things in this world. I could look at you smiling for hours and still not get tired of it. Your smile, your presence, the way you simply exist in a room — they have this ridiculous ability to light up my entire world. And I hope you never, ever stop smiling like that.</p>
+    <p>There are so many memories and tiny moments with you that have quietly etched themselves into my mind. I could use every word in all twenty-six letters of the alphabet, arrange them in every possible combination, and still fall short of explaining how beautiful those seconds with you have been to me. Some moments may have seemed ordinary to you. They were never quite ordinary to me.</p>
+    <p>From building our friendship in the first semester, to being ridiculously happy when you became the CR (and yes, I reserve the right to say I regretted that decision later — that's a completely different story 😂), to the Kuppam trip in second semester… then the days in second year when we barely got to see each other and somehow ended up missing those little everyday interactions. And that birthday gift — the one that made me cry because it was so thoughtful and beautiful. Every chapter has meant something to me.</p>
+    <p>We've had our funny moments, our chaos, our conversations, our silences, our ups and downs. It has been a proper roller-coaster, and if I could go back and live those college days again, knowing exactly how everything would turn out, I would still want to meet you on that first day. I would still want all those little moments. Especially the ones that didn't look like much at the time.</p>
+    <p>I genuinely don't know how to explain this without sounding a little dramatic, but you have become one of those people whose presence makes life feel warmer. I am so grateful that, somewhere along the way, a random college activity turned into a friendship that means this much to me. Maybe some people are not meant to be described perfectly. Maybe they're meant to be appreciated, remembered, and held close.</p>
+    <p>So here's me trying, in my very imperfect way, to tell you that I love you so much, Sachu. More than you probably realise. And no matter how busy life gets, how much things change, or how far we move from those college corridors, a part of me will always be grateful that I got to share that chapter with you.</p>
+    <p class="sign">With so much love, always — Chandini ♡</p>
+   </article>
+  </section>
+  <section class="section" id="story"><div class="section-head"><div class="eyebrow">little chapters, big feelings</div><h2>A timeline of us</h2><p>Tap each chapter. Some memories deserve more than a passing mention.</p></div>
+   <div class="timeline">
+    <details class="chapter"><summary><span class="num">01</span><span><small>the beginning</small><strong>The activity. The Malayalam. You.</strong></span><b>＋</b></summary><div class="chapter-body">I walked into that activity knowing absolutely nothing about the person I was about to meet. Then you started speaking Malayalam with Ammu and Kari, and suddenly there was this tiny plot twist. I had no idea that introduction would become such a significant little beginning.</div></details>
+    <details class="chapter"><summary><span class="num">02</span><span><small>first semester</small><strong>Friendship, CR duties & questionable decisions</strong></span><b>＋</b></summary><div class="chapter-body">We started building a friendship, one conversation and one ridiculous college day at a time. I was genuinely so happy when you became the CR. Whether I later regretted the administrative consequences is irrelevant. Mostly. 😂</div></details>
+    <details class="chapter"><summary><span class="num">03</span><span><small>second semester</small><strong>Kuppam, and a hundred little memories</strong></span><b>＋</b></summary><div class="chapter-body">The Kuppam trip deserves its own little place in this story. It is one of those memories that takes me straight back to that version of us — the college days, the people, the laughter, and the feeling that we had so much time ahead of us.</div></details>
+    <details class="chapter"><summary><span class="num">04</span><span><small>second year</small><strong>When seeing you became a little rarer</strong></span><b>＋</b></summary><div class="chapter-body">We didn't get to see each other as often, and I realised how much I had come to enjoy the ordinary bits: a quick conversation, a familiar face, a little update, just knowing you were around. Sometimes you only notice how much a routine means when it changes.</div></details>
+    <details class="chapter"><summary><span class="num">05</span><span><small>the birthday</small><strong>The gift that made me cry</strong></span><b>＋</b></summary><div class="chapter-body">You gave me one of the most beautiful and thoughtful gifts, and I cried. Not because it was just a gift, but because of what it made me feel: remembered, understood, and cared for. I don't think I will forget that feeling.</div></details>
+    <details class="chapter"><summary><span class="num">06</span><span><small>all the in-between days</small><strong>The moments that made the story ours</strong></span><b>＋</b></summary><div class="chapter-body">The conversations, the teasing, the random updates, the laughter, the serious talks, the times we showed up for each other. Not every memory needs a photograph. Some of the most important ones live quietly in the way a person makes you feel.</div></details>
+   </div>
+  </section>
+  <section class="section" id="reasons"><div class="section-head"><div class="eyebrow">a very incomplete list</div><h2>23 reasons I cherish you</h2><p>Twenty-three little windows into why you matter to me. Tap each one to open it.</p></div><div class="reasons-grid" id="reasonsGrid"></div></section>
+  <section class="section" id="photos"><div class="section-head"><div class="eyebrow">proof that these days happened</div><h2>Little frames of you</h2><p>Some photographs are just photographs. Some are tiny time machines. Tap any picture to see it properly.</p></div><div class="gallery" id="gallery"></div></section>
+  <section class="section" id="video"><div class="section-head"><div class="eyebrow">press play, take a tiny trip back</div><h2>A little moving memory</h2><p>Because sometimes a photograph isn't quite enough.</p></div><div class="video-box"><video controls playsinline preload="metadata" poster="assets/together-04.webp"><source src="assets/our-little-video.mp4" type="video/mp4">Your browser does not support this video.</video><div class="video-caption">A little piece of us, saved in motion. ♡</div></div></section>
+  <section class="section" id="last"><div class="final-card"><div class="eyebrow">♡ one last thing, Sachu</div><h2>Keep this little corner.</h2><p>You don't have to say anything after seeing this. I just wanted you to have something you could come back to — a small reminder that you have been, and continue to be, deeply appreciated.</p><p><strong>There's one more thing…</strong></p><p>If I could give you one thing, it would be the ability to see yourself, even for a moment, through the eyes of the people who genuinely care about you. You would understand why your smile matters, why your presence is missed, why your efforts are noticed, and why you are so much more important than you sometimes give yourself credit for.</p><p>I hope life is gentle with you. I hope you get to do every beautiful thing you dream of. And I hope you never forget that somewhere in this world, there is a girl who is endlessly glad that one day, during one ordinary college activity, she happened to meet you.</p><p>Happy memories, always. And a little bit of extra love, just because. ♡</p><div class="signature">— Your Chunnu</div><button class="btn" id="hug">One last birthday hug ♡</button></div></section>
+ </main>
+ <footer class="footer">MADE WITH LOVE · FOR SACHU · FROM CHUNNU</footer>
+</div>
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph"><button id="closeLightbox" aria-label="Close">×</button><img id="lightboxImg" alt="A photograph from our memories"></div>
+<div id="confetti" aria-hidden="true"></div>
+<script>
+const reasons=[
+['Your smile','It is genuinely one of my favourite sights. The kind of smile that makes a day feel lighter without even trying.'],
+['Your presence','You have this way of making an ordinary place feel a little more familiar just by being there.'],
+['The way you make me laugh','Even the most random conversations with you can become the highlight of a day.'],
+['Our unexpected beginning','I still love that I met you through an activity and only discovered the Malayalam connection afterwards. What a plot twist.'],
+['The friendship we built','It grew through ordinary college days, and somehow became something I treasure so much.'],
+['Your thoughtful side','You remember, you notice, and sometimes you do things that mean far more than you probably realise.'],
+['That birthday gift','You made me feel so remembered that I actually cried. I will always hold on to that memory.'],
+['The Kuppam memories','A whole chapter of college that I can revisit in my head whenever I want.'],
+['The little conversations','The random updates and tiny exchanges have often meant more to me than grand gestures.'],
+['Your determination','I admire the way you keep showing up and trying, even when things are not easy.'],
+['Your growth','It has been lovely watching you move forward and become more of yourself.'],
+['Your dreams','I love seeing you excited about the things you want to create and accomplish.'],
+['Your creative side','The ideas, the stories, the filmmaking spark — I hope you never stop making things.'],
+['Your sense of humour','You are occasionally a pain, obviously. But you are also very, very funny.'],
+['The serious talks','Thank you for trusting me with conversations that were not always easy. I never take that lightly.'],
+['The comfort of familiarity','Even after a gap, there is something special about talking to someone who has shared so much of your story.'],
+['The way you care','Sometimes it shows in small gestures rather than big speeches. I notice those things.'],
+['Your resilience','You have had your own difficult chapters, and I respect the strength it takes to keep moving.'],
+['The memories we made','Some of my happiest college memories have you somewhere in the frame.'],
+['The person I got to know','Not just the version everyone sees, but the person behind the jokes, responsibilities and everyday life.'],
+['How much I have learned','Knowing you has given me new perspectives and moments of understanding I will carry with me.'],
+['The happiness you bring','You have been part of so many of my positive memories. That is not a small thing.'],
+['Simply being you','I could write another twenty-three reasons after this. For now, this one is for the fact that you are you — and that is already a lot.']
+];
+const photos=['together-01.webp','together-02.webp','together-03.webp','together-04.webp','together-05.webp','1000235531.webp','1000235533.webp','1000235537.webp','1000235543.webp','1000235545.webp','1000235547.webp','1000235549.webp','1000235551.webp','1000235552.webp','1000235554.webp','1000235558.webp','1000235561.webp','1000235526.webp'];
+const rg=document.getElementById('reasonsGrid');reasons.forEach((r,i)=>{const b=document.createElement('button');b.className='reason';b.innerHTML=`<span class="reason-no">REASON ${String(i+1).padStart(2,'0')}</span><strong>${r[0]}</strong><span class="reveal">${r[1]}</span>`;b.addEventListener('click',()=>b.classList.toggle('open'));rg.appendChild(b)});
+const gallery=document.getElementById('gallery'),box=document.getElementById('lightbox'),lb=document.getElementById('lightboxImg');photos.forEach((f,i)=>{const b=document.createElement('button');b.className='photo';b.setAttribute('aria-label','Open photograph '+(i+1));const im=document.createElement('img');im.src='assets/'+f;im.alt='A photograph from our memories';im.loading='lazy';im.onerror=()=>{b.style.display='none'};b.appendChild(im);b.addEventListener('click',()=>{lb.src=im.src;box.classList.add('show')});gallery.appendChild(b)});
+function confetti(){const c=document.getElementById('confetti');const colors=['#d9a7a1','#e7d5b5','#c8a7b5','#b9c7b1','#f0c8a7'];for(let i=0;i<85;i++){const p=document.createElement('i');p.className='piece';p.style.left=Math.random()*100+'%';p.style.background=colors[i%colors.length];p.style.animationDelay=Math.random()*1.1+'s';p.style.animationDuration=(2.7+Math.random()*2)+'s';p.style.transform=`rotate(${Math.random()*180}deg)`;c.appendChild(p);setTimeout(()=>p.remove(),5200)}}
+document.getElementById('enter').addEventListener('click',()=>{document.getElementById('opening').style.display='none';document.getElementById('site').style.display='block';confetti();window.scrollTo(0,0)});
+document.getElementById('hug').addEventListener('click',()=>{confetti();document.getElementById('hug').textContent='Hug delivered. Hold on to it. ♡'});
+document.getElementById('closeLightbox').addEventListener('click',()=>box.classList.remove('show'));box.addEventListener('click',e=>{if(e.target===box)box.classList.remove('show')});document.addEventListener('keydown',e=>{if(e.key==='Escape')box.classList.remove('show')});
+</script>
+</body>
+</html>
